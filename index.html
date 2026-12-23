@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Art Silk Ribbon</title>
+<meta name="claude:search" content="Website design for Art Silk Ribbon, the hand embroidery studio of Natalia in Lviv, Ukraine. Visitors browse silk ribbon bouquets, pendants, cards and embroidered children's drawings by category, compare real wedding bouquets with their embroidered copies, fill a basket and draft a custom order. Deep green and white with a moving silk ribbon, in English and Ukrainian.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14312b">
+<meta property="og:title" content="Art Silk Ribbon">
+<meta property="og:description" content="Flowers that never fade. Silk ribbon embroidery by Natalia, Lviv.">
+<meta property="og:image" content="https://saintd1smas.github.io/artsilkribbon/img/t_bouquets.webp">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400..700&family=Oranienbaum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Art Silk Ribbon</a>
+    <nav id="nav">
+      <a href="#shop" data-ua="Вироби">Shop</a>
+      <a href="#bouquet" data-ua="Весільний букет">Wedding bouquets</a>
+      <a href="#natalia" data-ua="Наталія">Natalia</a>
+      <a href="#order" data-ua="Замовити своє">Custom order</a>
+    </nav>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button><button type="button" data-lang="ua">УКР</button>
+      </div>
+      <button type="button" class="basket" id="openBasket"><span data-ua="Кошик">Basket</span> <b id="count">0</b></button>
+      <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav" data-ua="Меню">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <canvas id="silk" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <figure class="mount">
+      <div class="oval"><img src="img/natalia.webp" width="1200" height="1440" fetchpriority="high" alt="Natalia, embroidery artist" data-ua-alt="Наталія, майстриня вишивки"></div>
+      <figcaption data-ua="Наталія, Львів">Natalia, Lviv</figcaption>
+    </figure>
+    <div class="say">
+      <h1 data-ua="Квіти, що не в’януть">Flowers that never fade</h1>
+      <p data-ua="Наталія вишиває шовковими стрічками по льону: весільні букети, підвіски, листівки. <b>Кожну пелюстку вона складає й пришиває вручну</b> у своїй львівській майстерні.">Natalia embroiders with silk ribbon on linen: wedding bouquets, pendants and cards. <b>She folds and stitches every petal by hand</b> in her studio in Lviv.</p>
+      <div class="btns">
+        <a class="btn" href="#shop" data-ua="Дивитися вироби">Browse the shop</a>
+        <a class="btn line" href="#order" data-ua="Замовити свій букет">Order your own bouquet</a>
+      </div>
+      <a class="proof" href="https://www.etsy.com/shop/ArtSilkRibbon#reviews" target="_blank" rel="noopener"><span aria-hidden="true">★★★★★</span> <span data-ua="<b>5,0 на Etsy</b>, 146 відгуків, 408 замовлень"><b>5.0 on Etsy</b>, 146 reviews, 408 orders</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="kinds" aria-labelledby="kindsH">
+  <div class="wrap">
+    <h2 id="kindsH" data-ua="Що ви шукаєте?">What are you looking for?</h2>
+    <div class="windows">
+      <a href="#bouquets"><span class="win"><img src="img/t_bouquets.webp" width="880" height="1100" alt=""></span><strong data-ua="Весільні букети">Wedding bouquets</strong><small data-ua="від $212">from $212</small></a>
+      <a href="#pendants"><span class="win"><img src="img/t_pendants.webp" width="880" height="1100" alt=""></span><strong data-ua="Підвіски">Pendants</strong><small data-ua="від $100">from $100</small></a>
+      <a href="#cards"><span class="win"><img src="img/t_cards.webp" width="880" height="1100" alt=""></span><strong data-ua="Листівки">Cards</strong><small data-ua="від $35">from $35</small></a>
+      <a href="#children"><span class="win"><img src="img/t_children.webp" width="880" height="1100" alt=""></span><strong data-ua="Дитячі малюнки">Children’s drawings</strong><small data-ua="від $97">from $97</small></a>
+      <a href="#picture"><span class="win"><img src="img/t_pictures.webp" width="880" height="1100" alt=""></span><strong data-ua="Картини">Pictures</strong><small data-ua="$878">$878</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="same" id="bouquet">
+  <div class="wrap same-in">
+    <div class="cmp" id="cmp">
+      <img id="cmpB" src="img/x1b.webp" alt="The real wedding bouquet" data-ua-alt="Живий весільний букет">
+      <img id="cmpA" src="img/x1a.webp" alt="The same bouquet embroidered in silk ribbon" data-ua-alt="Той самий букет, вишитий стрічками">
+      <i aria-hidden="true"></i>
+      <span class="tag l" data-ua="Шовк">Silk</span><span class="tag r" data-ua="Живі квіти">Fresh flowers</span>
+      <input type="range" id="cmpR" min="0" max="100" value="50" aria-label="Compare the embroidered and the real bouquet" data-ua-aria="Порівняти вишитий і живий букет">
+    </div>
+    <div class="same-say">
+      <h2 data-ua="Ваш весільний букет, пелюстка за пелюсткою">Your wedding bouquet, petal for petal</h2>
+      <p data-ua="<b>Надішліть фото букета.</b> Наталія підбере стрічки в тон, відтворить кожну квітку і, якщо захочете, вишиє ваші імена та дату."><b>Send a photo of your bouquet.</b> Natalia matches the ribbons to it, rebuilds each flower and, if you like, stitches your names and date below.</p>
+      <div class="picks" role="group" aria-label="Choose a bouquet" data-ua-aria="Виберіть букет">
+        <button type="button" data-x="1" aria-pressed="true"><img src="img/x1a.webp" alt="Anemones and peach roses" data-ua-alt="Анемони й персикові троянди"></button>
+        <button type="button" data-x="2" aria-pressed="false"><img src="img/x2a.webp" alt="Cornflowers and burgundy roses" data-ua-alt="Волошки й бордові троянди"></button>
+        <button type="button" data-x="3" aria-pressed="false"><img src="img/x3a.webp" alt="Red roses" data-ua-alt="Червоні троянди"></button>
+      </div>
+      <a class="btn" href="#order" data-ua="Замовити свій букет">Order your own bouquet</a>
+    </div>
+  </div>
+</section>
+
+<section class="years" aria-labelledby="yearsH">
+  <div class="wrap">
+    <h2 id="yearsH" data-ua="Подарунок на річницю, у якому все збігається">An anniversary gift that fits the tradition</h2>
+    <p class="lead" data-ua="Кожній річниці належить свій матеріал. У вишитому букеті є <b>бавовна, льон і шовк</b>, тож він пасує до трьох.">Each anniversary has its own material. An embroidered bouquet holds <b>cotton, linen and silk</b>, so it suits three of them.</p>
+    <ul>
+      <li><b class="n">2</b><div><strong data-ua="Друга річниця: бавовна">Second year: cotton</strong><span data-ua="Нитка, якою пришита кожна пелюстка">The thread that holds each petal</span></div></li>
+      <li><b class="n">4</b><div><strong data-ua="Четверта річниця: льон">Fourth year: linen</strong><span data-ua="Полотно, на якому лежить букет">The cloth the bouquet rests on</span></div></li>
+      <li><b class="n">12</b><div><strong data-ua="Дванадцята річниця: шовк">Twelfth year: silk</strong><span data-ua="Стрічки, з яких складені квіти">The ribbon the flowers are made of</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <nav class="tabs" aria-label="Categories" data-ua-aria="Категорії"><div class="wrap" id="tabs"></div></nav>
+  <div class="wrap" id="groups"></div>
+</section>
+
+<section class="picture" id="picture">
+  <img src="img/v_town.webp" alt="Ribbon embroidered picture of an old stone street in bloom" data-ua-alt="Вишита стрічками картина: стара кам’яна вуличка у квітах">
+  <div class="wrap pic-in">
+    <div class="pic-card">
+      <h2 data-ua="Вуличка у квітах">A street in bloom</h2>
+      <p data-ua="Картина 46 × 56 см. Об’ємні квіти зі стрічок, тіні дописані аквареллю. <b>Існує в одному примірнику.</b>">An 18 × 22 inch picture. The flowers are raised ribbon, the shadows are painted in watercolour. <b>There is only one.</b></p>
+      <p class="price">$878</p>
+      <button type="button" class="btn" data-open="town" data-ua="Роздивитися">Take a closer look</button>
+    </div>
+  </div>
+</section>
+
+<section class="nat" id="natalia">
+  <div class="wrap nat-in">
+    <figure><img src="img/natalia2.webp" alt="Natalia on an evening street" data-ua-alt="Наталія на вечірній вулиці"></figure>
+    <div>
+      <h2 data-ua="Вітаю, я Наталія">Hello, I’m Natalia</h2>
+      <p class="big" data-ua="Я живу у Львові й вишиваю шовковими стрічками. Складаю стрічку в пелюстки, пришиваю їх до льону, а де квітці бракує глибини, додаю тінь аквареллю.">I live in Lviv and embroider with silk ribbon. I fold the ribbon into petals, stitch them to linen, and where a flower needs more depth I paint the shadow in watercolour.</p>
+      <p data-ua="Усе роблю сама, вдома. Моя перша порадниця й найсуворіша поціновувачка мистецтва — донька.">I make everything myself, at home. My daughter is my first adviser and my resident art critic.</p>
+      <p data-ua="З 2017 року мої роботи їдуть до людей у різних країнах. Найчастіше мені довіряють спогади: <b>весільний букет, квітку для мами, малюнок дитини.</b> Розкажіть мені про свій.">Since 2017 my work has travelled to people in many countries. Most often they trust me with a memory: <b>a wedding bouquet, a flower for their mother, a child’s drawing.</b> Tell me about yours.</p>
+      <a class="btn" href="#order" data-ua="Написати Наталії">Write to Natalia</a>
+    </div>
+  </div>
+</section>
+
+<section class="word">
+  <div class="wrap">
+    <blockquote>
+      <p data-ua="«Найдорожча листівка, яку я коли-небудь купував, і вона варта кожного пенні».">“It is the most expensive card I have ever bought and it is worth every penny.”</p>
+      <cite data-ua="Дейн, покупець з Etsy, грудень 2025. Переклад з англійської">Dane, Etsy customer, December 2025</cite>
+    </blockquote>
+    <a href="https://www.etsy.com/shop/ArtSilkRibbon#reviews" target="_blank" rel="noopener" data-ua="Читати всі 146 відгуків на Etsy">Read all 146 reviews on Etsy</a>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap order-in">
+    <div>
+      <h2 data-ua="Замовити своє">Order something of your own</h2>
+      <ol>
+        <li><b data-ua="Надішліть кілька чітких фото">Send a few clear photos</b><span data-ua="Букет, улюблена квітка або малюнок дитини.">Your bouquet, a favourite flower or a child’s drawing.</span></li>
+        <li><b data-ua="Виберіть розмір та оформлення">Choose the size and setting</b><span data-ua="П’яльця, рамка чи підвіска. Можна додати імена й дату.">Hoop, frame or pendant. Names and a date can be added.</span></li>
+        <li><b data-ua="Стежте за роботою">Watch it take shape</b><span data-ua="Наталія надсилає фото в процесі, щоб усе вийшло так, як ви хочете.">Natalia sends photos as she works, so you can check every detail.</span></li>
+        <li><b data-ua="Отримайте посилку з трек-номером">Receive it with tracking</b><span data-ua="Доставка в США, Європу та весь світ. Якщо є важлива дата, вкажіть її.">Shipped to the US, Europe and worldwide. If you have a date in mind, tell her.</span></li>
+      </ol>
+      <div class="contact">
+        <h3 data-ua="Або напишіть напряму">Or write to her directly</h3>
+        <p><span data-ua="Ел. пошта">Email</span> <a id="mail"></a></p>
+        <p><span>Instagram</span> <a href="https://www.instagram.com/artsilkribbon/" target="_blank" rel="noopener">@artsilkribbon</a></p>
+        <p><span>Etsy</span> <a href="https://www.etsy.com/shop/ArtSilkRibbon" target="_blank" rel="noopener">ArtSilkRibbon</a></p>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <fieldset><legend data-ua="Що вишити?">What should she make?</legend><div class="chips">
+        <label><input type="radio" name="what" id="w0" checked><span data-ua="Весільний букет">Wedding bouquet</span></label>
+        <label><input type="radio" name="what" id="w1"><span data-ua="Підвіску">Pendant</span></label>
+        <label><input type="radio" name="what" id="w2"><span data-ua="Листівку">Card</span></label>
+        <label><input type="radio" name="what" id="w3"><span data-ua="Дитячий малюнок">Child’s drawing</span></label>
+        <label><input type="radio" name="what" id="w4"><span data-ua="Щось інше">Something else</span></label>
+      </div></fieldset>
+      <div class="two">
+        <p><label for="fName" data-ua="Ваше ім’я">Your name</label><input id="fName" autocomplete="name"></p>
+        <p><label for="fMail" data-ua="Ел. пошта">Email</label><input id="fMail" type="email" autocomplete="email"></p>
+      </div>
+      <fieldset><legend data-ua="Коли потрібно?">When do you need it?</legend><div class="chips">
+        <label><input type="radio" name="when" id="d0" checked><span data-ua="Не поспішаю">No rush</span></label>
+        <label><input type="radio" name="when" id="d1"><span data-ua="За місяць-два">In a month or two</span></label>
+        <label><input type="radio" name="when" id="d2"><span data-ua="До певного дня">By a certain day</span></label>
+      </div><div id="cal" hidden></div></fieldset>
+      <label for="fText" data-ua="Розкажіть про задум">Tell her about it</label>
+      <textarea id="fText" rows="4"></textarea>
+      <label for="fPhoto" class="drop"><b id="dropText"></b><small data-ua="JPG, PNG або WebP, до 5 фото">JPG, PNG or WebP, up to 5 photos</small><input id="fPhoto" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+      <p id="photoErr" role="alert"></p>
+      <div id="thumbs"></div>
+      <p id="err" role="alert"></p>
+      <button class="btn" data-ua="Надіслати запит">Send request</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="img/logo.png" width="610" height="525" alt="Art Silk Ribbon, premium memory gifts">
+    <ul>
+      <li><a href="https://www.instagram.com/artsilkribbon/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.pinterest.com/natalyanikitchu/" target="_blank" rel="noopener">Pinterest</a></li>
+      <li><a href="https://www.etsy.com/shop/ArtSilkRibbon" target="_blank" rel="noopener">Etsy</a></li>
+    </ul>
+    <p data-ua="Макет сайту. Ціни й фото з магазину ArtSilkRibbon на Etsy, грудень 2026. Оплату й надсилання форми ще не підключено.">Website preview. Prices and photos from ArtSilkRibbon on Etsy, December 2026. Checkout and the request form are not connected yet.</p>
+  </div>
+</footer>
+
+<dialog id="item" aria-labelledby="iName">
+  <button type="button" class="x" data-close aria-label="Close" data-ua-aria="Закрити">×</button>
+  <div class="item-in">
+    <div><img id="iImg" alt=""><div id="iThumbs"></div></div>
+    <div class="item-say">
+      <h2 id="iName"></h2><p class="price" id="iPrice"></p><p id="iText"></p><p id="iMeta"></p>
+      <button type="button" class="btn" id="iAdd"></button>
+      <a id="iEtsy" target="_blank" rel="noopener" data-ua="Відкрити на Etsy">View on Etsy</a>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="bag" aria-labelledby="bagH">
+  <button type="button" class="x" data-close aria-label="Close" data-ua-aria="Закрити">×</button>
+  <h2 id="bagH" data-ua="Кошик">Basket</h2>
+  <div id="bagList"></div>
+  <div id="bagEnd">
+    <p class="sum"><span data-ua="Разом">Total</span><b id="sum"></b></p>
+    <p data-ua="Оплата запрацює, коли сайт буде готовий. А поки кожен виріб можна купити на Etsy за посиланням поруч.">Checkout opens when the site is finished. Until then, buy each piece on Etsy with the link beside it.</p>
+  </div>
+</dialog>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+<script src="ribbon.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
